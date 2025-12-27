@@ -1,55 +1,45 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- 
+Sync Impact Report:
+- Version change: (new) -> 1.0.0
+- List of modified principles: Established I. AI-Driven Implementation, II. Spec-Driven Development, III. Clean Code, IV. Phase 1 Constraints.
+- Added sections: Technology Stack & Environment, Repository Structure.
+- Templates requiring updates: N/A (Initial Setup).
+- Follow-up TODOs: Ensure README.md and GEMINI.md reflect these principles.
+-->
+
+# The Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI-Driven Implementation (Non-Negotiable)
+No manual coding is allowed. All implementation must be generated via the Gemini CLI. The user acts as the Product Architect; the AI acts as the Lead Developer. Code changes are result of prompt iterations.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development (SDD)
+Adhere strictly to the SDD workflow: Write Spec → Generate Plan → Break into Tasks → Implement via Gemini CLI. No code is written without a defining specification and plan using Spec-Kit Plus templates.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clean Code & Modern Standards
+Code must adhere to PEP 8 standards. Emphasize modular structure and robust error handling. Documentation and type hinting are required for all public interfaces.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Phase 1 Constraints
+Implementation is limited to a Console-based CLI application. Storage must be In-Memory (list/dict) only; no persistence. Features are restricted to Basic Level: Add, Delete, Update, View, Complete.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Technology Stack & Environment
 
-### [PRINCIPLE_6_NAME]
+- **Manager**: `uv` (for project and dependency management)
+- **Language**: Python 3.13+
+- **Tooling**: Gemini CLI (for code generation), Spec-Kit Plus (for specifications)
+- **OS**: win32 (Windows)
 
+## Repository Structure
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- `.specify/memory/constitution.md`: This governance document.
+- `specs/`: Directory for all specification files (history).
+- `src/`: Source directory for Python code.
+- `README.md`: Setup instructions (e.g., `uv venv`, `uv pip install`) and usage.
+- `GEMINI.md`: Gemini CLI instructions and prompts used.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other project documents. Amendments require a documented plan and user approval. Code reviews must verify that prompts and process (via Gemini CLI) were followed, not just the output.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-28 | **Last Amended**: 2025-12-28

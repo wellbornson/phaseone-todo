@@ -208,3 +208,16 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Prompt History
+- 2025-12-28: Implemented Basic Memory Todo App (Phase 1)
+  - Prompt 1: Project Setup (UV, File Skeleton)
+  - Prompt 2: Data Model (Task, TaskManager)
+  - Prompt 3: Add Task Function (Logic + Tests)
+  - Prompt 4: View Task List (Logic + Tests)
+  - Prompt 5: CLI Loop (Main.py basic structure)
+  - Prompt 6: Mark Complete (Logic + Tests + CLI)
+  - Prompt 7: Update Task (Logic + Tests + CLI)
+  - Prompt 8: Delete Task (Logic + Tests + CLI)
+  - Prompt 9: Error Handling (Validation, Try/Except)
+  - Prompt 10: Documentation (README.md, GEMINI.md)
